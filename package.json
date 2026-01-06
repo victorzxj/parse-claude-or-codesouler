@@ -1,0 +1,79 @@
+{
+  "name": "claude-codesouler-api",
+  "version": "1.0.0",
+  "description": "A unified API server that integrates Claude Code and CodeSouler CLI tools with real-time streaming support",
+  "main": "server.js",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node server.js",
+    "client": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "node test_cli_api.js && node test_frontend_format.js",
+    "test:cli": "node test_cli_api.js",
+    "test:frontend": "node test_frontend_format.js",
+    "eject": "react-scripts eject",
+    "dev": "nodemon server.js",
+    "dev:server": "NODE_ENV=development nodemon server.js"
+  },
+  "keywords": [
+    "claude-code",
+    "codesouler",
+    "cli-integration",
+    "api-server",
+    "streaming",
+    "sse",
+    "real-time",
+    "ai-tools",
+    "nodejs",
+    "express"
+  ],
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com",
+    "url": "https://github.com/yourusername"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/parseClaudeOrCodesouler.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/parseClaudeOrCodesouler/issues"
+  },
+  "homepage": "https://github.com/yourusername/parseClaudeOrCodesouler#readme",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2",
+    "node-pty": "^1.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.1"
+  },
+  "peerDependencies": {
+    "claude-code": "*",
+    "codesouler": "*"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "proxy": "http://localhost:3001"
+}
